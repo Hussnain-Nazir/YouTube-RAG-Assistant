@@ -1,7 +1,7 @@
 """
 app.py
 ------
-Streamlit UI for the YouTube RAG Assistant.
+Streamlit UI for the AI YouTube Assistant.
 
 The video is processed from the sidebar; the main area is a real chat interface for asking questions about
 it, grounded strictly in the transcript content.
@@ -31,7 +31,7 @@ load_dotenv()
 # ---------------------------------------------------------------------------
 
 st.set_page_config(
-    page_title="YouTube RAG Assistant",
+    page_title="AI YouTube Assistant",
     layout="centered",
     initial_sidebar_state="expanded",
 )
@@ -237,7 +237,7 @@ def render_debug_chunks(sources):
 # ---------------------------------------------------------------------------
 
 with st.sidebar:
-    st.markdown('<div class="sidebar-brand">YouTube RAG Assistant</div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-brand">AI YouTube Assistant</div>', unsafe_allow_html=True)
     st.caption("Chat with any YouTube video - answers are grounded strictly in its transcript.")
 
     st.markdown("---")
@@ -318,7 +318,7 @@ with st.sidebar:
 st.markdown(
     """
     <div class="app-header">
-        <h1>YouTube RAG Assistant</h1>
+        <h1>AI YouTube Assistant</h1>
         <p>Chat with any YouTube video</p>
     </div>
     """,

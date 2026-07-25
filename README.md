@@ -1,4 +1,4 @@
-# YouTube RAG Assistant
+# AI YouTube Assistant
 
 Chat with any YouTube video. Paste a URL, and ask questions - answers are generated
 strictly from the video's transcript using Retrieval-Augmented Generation (RAG),
@@ -27,7 +27,7 @@ Gemini, and ChromaDB.
 ## File Structure
 
 ```
-YouTube-RAG-Assistant/
+AI-YouTube-Assistant/
 ├── app.py               # Streamlit UI
 ├── rag_pipeline.py      # RAG logic: embeddings, ChromaDB, retrieval, generation
 ├── utils.py             # Helpers: video ID extraction, transcript fetch, chunking

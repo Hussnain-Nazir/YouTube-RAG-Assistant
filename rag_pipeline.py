@@ -1,7 +1,7 @@
 """
 rag_pipeline.py
 ---------------
-Core RAG (Retrieval-Augmented Generation) logic for the YouTube RAG Assistant.
+Core RAG (Retrieval-Augmented Generation) logic for the AI YouTube Assistant.
 
 Responsibilities:
     * Generating embeddings via the Gemini embedding model

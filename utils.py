@@ -1,7 +1,7 @@
 """
 utils.py
 --------
-Helper functions for the YouTube RAG Assistant.
+Helper functions for the AI YouTube Assistant.
 
 Responsibilities:
     * Extracting a YouTube video ID from various URL formats
