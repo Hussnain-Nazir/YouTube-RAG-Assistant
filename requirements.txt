@@ -1,0 +1,5 @@
+streamlit>=1.38.0
+google-genai>=0.3.0
+chromadb>=0.5.5
+youtube-transcript-api>=0.6.2
+python-dotenv>=1.0.1
